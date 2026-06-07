@@ -1,0 +1,21 @@
+
+.env
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Data 
+data/raw/
+data/processed/
+data/chroma/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
